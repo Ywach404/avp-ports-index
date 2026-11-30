@@ -1314,7 +1314,7 @@ wind-waker-vr:
   warnings: []
 xbawks:
   archived: false
-  commits_since_scan: 1
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-11-17T23:35:33Z'
@@ -1334,13 +1334,14 @@ xbawks:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 92
+  scan_confidence: 95
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
+  scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-11-24T20:43:20Z'
-  scanned_commit: dc753349d88b19cf91707b2d34179277ca1c24a8
+  scan_state: current
+  scanned_at: '2026-11-30T06:56:06Z'
+  scanned_commit: fadfa58660395e7aef3cb73334e501d16b61e8d8
   testflight: null
   warnings: []
