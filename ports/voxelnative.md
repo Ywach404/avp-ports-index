@@ -17,12 +17,12 @@ Then follow the [install guide](https://github.com/edgytoast/voxelnative/blob/b9
 | Status | Working: Joining a server and playing works in the headset, with VoxeLibre as the daily driver. The README calls it a work in progress, rough in places. |
 | Plays as | 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-11-28 · 0 commits since |
+| Scan | Scanned 2026-11-28 · 9 commits since |
 | Source (scanned) | [edgytoast/voxelnative at b9cadaaa89da](https://github.com/edgytoast/voxelnative/tree/b9cadaaa89da181af36dadb7ef7f1f815258093a) |
 | Install guide | [AVP-INSTALL.md at b9cadaaa89da](https://github.com/edgytoast/voxelnative/blob/b9cadaaa89da181af36dadb7ef7f1f815258093a/AVP-INSTALL.md) |
 | Repo | [edgytoast/voxelnative](https://github.com/edgytoast/voxelnative) |
 | License | Custom license |
-| Last commit | 2026-11-27 |
+| Last commit | 2026-11-29 |
 | visionOS | 26.0 or later |
 | Input | game controller |
 | Tags | luanti, minetest, voxelibre, voxel, sandbox, vr, 6dof |
