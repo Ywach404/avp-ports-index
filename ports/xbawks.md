@@ -17,7 +17,7 @@ Then follow the [install guide](https://github.com/Ywach404/xbawks-avp/blob/fadf
 | Status | Working: Original Xbox emulator \(xemu port\) running on the headset. Needs Apparition on a Mac at every launch for JIT. Many titles play; see the compatibility table. |
 | Plays as | 2D |
 | Health | OK |
-| Scan | Scanned 2026-11-30 · 0 commits since |
+| Scan | Scanned 2026-11-30 · 1 commit since |
 | Source (scanned) | [Ywach404/xbawks-avp at fadfa5866039](https://github.com/Ywach404/xbawks-avp/tree/fadfa58660395e7aef3cb73334e501d16b61e8d8) |
 | Install guide | [AVP-INSTALL.md at fadfa5866039](https://github.com/Ywach404/xbawks-avp/blob/fadfa58660395e7aef3cb73334e501d16b61e8d8/AVP-INSTALL.md) |
 | Repo | [Ywach404/xbawks-avp](https://github.com/Ywach404/xbawks-avp) |
@@ -31,11 +31,11 @@ Original Xbox emulator for Apple Vision Pro, running on the headset. A port of x
 
 ## Screenshots
 
-From the port's repo at dc753349d88b.
+From the port's repo at fadfa5866039.
 
-<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/dc753349d88b19cf91707b2d34179277ca1c24a8/docs/media/promo.gif" alt="Screenshot of Xbawks" width="400">
-<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/dc753349d88b19cf91707b2d34179277ca1c24a8/docs/media/colorways.gif" alt="Screenshot of Xbawks" width="400">
-<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/dc753349d88b19cf91707b2d34179277ca1c24a8/docs/media/dpad.gif" alt="Screenshot of Xbawks" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/fadfa58660395e7aef3cb73334e501d16b61e8d8/docs/media/promo.gif" alt="Screenshot of Xbawks" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/fadfa58660395e7aef3cb73334e501d16b61e8d8/docs/media/colorways.gif" alt="Screenshot of Xbawks" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/fadfa58660395e7aef3cb73334e501d16b61e8d8/docs/media/dpad.gif" alt="Screenshot of Xbawks" width="400">
 
 ## Credits
 
