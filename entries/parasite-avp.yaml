@@ -18,9 +18,9 @@ description: "Parasite Eve as a diorama on your table, by A. Cervantez: a native
 tags: [rpg, tabletop, diorama, pre-rendered, realitykit, psyz, ps-vr2-sense]
 media:
   screenshots:
+    - media/museum.gif
     - media/battle-and-results.gif
     - media/soho-street.gif
-    - media/corridor-sewers.gif
   icon: media/icon.png
 credits:
   - name: "A. Cervantez"
